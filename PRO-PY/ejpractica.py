@@ -30,3 +30,14 @@ def intercalar (lista_a:list, lista_b:list)-> list:
         resultado.append(lista_b[i])
 
     return resultado
+
+print(intercalar([1,3],['a','b','c']))
+
+"""
+Define una fucnición llmada analizar secuencias con la isguiente signatura
+analizar secuencias (lista: list[list[int]]) -> list [tuple[int, int,int]]
+que reciba una lista de numeros entero y , para cada sublista, devuelva una tupla (lonitud, suma, maximo)
+"""
+lista_enteros = []
+def analizar_secuencias (lista_enteros ista: list[list[int]]) -> list [tuple[int, int,int]):
+    pass
