@@ -69,3 +69,12 @@ def eliminar_duplicados (lista):
 datos = [1, 2, 4, 3, 2, 4, 5, 6, 2]
 eliminar_duplicados(datos);
 print(datos)                                                                                                                                               
+
+"""
+Considérese la siguiente fórmula (debida a Herón de Alejandría), que expresa el valor
+de la superficie S de un triángulo cualquiera en función de sus lados, a, b y c:
+Escribir una función que obtenga el valor 𝑆 a partir de 𝑎, 𝑏 y 𝑐, evitando el cálculo
+repetido del semiperímetro, 𝑠𝑝 = 𝑎+𝑏+𝑐
+2 , y almacenando el resultado finalmente en la
+variable S.
+"""
