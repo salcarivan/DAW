@@ -47,3 +47,25 @@ def ordenar_burbuja (lista_burbuja):
 # print(ordenar_burbuja([]))
 # print(ordenar_burbuja([3, 3, 1, 2]))
 # print(ordenar_burbuja([-2, 5, -8, 0]))
+
+"""
+Escribir una función eliminar_duplicados(lista) que reciba una lista de elementos
+y la modifique eliminando los elementos repetidos, de forma que sólo aparezcan una
+vez, en el mismo orden en el que aparecen en la lista.
+Ejemplo:
+>>> datos = [1, 2, 4, 3, 2, 4, 5, 6, 2]
+>>> eliminar_duplicados(datos)
+>>> print(datos)
+[1, 2, 4, 3, 5, 6]
+"""
+def eliminar_duplicados (lista):
+    sin_repetidos= []
+
+    for elemento in lista:
+        if elemento not in sin_repetidos:
+            sin_repetidos.append(elemento)
+
+    lista[:]= sin_repetidos
+datos = [1, 2, 4, 3, 2, 4, 5, 6, 2]
+eliminar_duplicados(datos);
+print(datos)                                                                                                                                               
