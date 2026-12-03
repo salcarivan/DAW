@@ -14,3 +14,5 @@ def enteros_cubiertos (lista: list[tuple[int, int]]) -> int:
     i=0
     while i < len(lista):
         range ([i], [i-1])
+
+enteros_cubiertos ([(1,6)])
