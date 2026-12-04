@@ -8,11 +8,21 @@ distitos cubiertos por esos intervalos, teniendo en cuenta que:
 entros_cubiertos ([(80,81), (1,2), (9,11)])-> 7 # Los enteros cubiertos por los tres intervalos son: 1,2, 9, 10, 11, 81
 entros_cubiertos ([(3,6), (4,6), (5,6)])-> 4 # Los enteros cubiertos por los tres intervalos son: 3,4,5,6
 entros_cubiertos ([(1,2), (1,2), (1,2)])-> 2 # Los enteros cubiertos por los tres intervalos son: 1, 2
-"""
+""" 
+
 def enteros_cubiertos (lista: list[tuple[int, int]]) -> int:
-
-    i=0
+    vistos = []
+    i= 0
     while i < len(lista):
-        range ([i], [i-1])
-
-enteros_cubiertos ([(1,6)])
+        inf,sup = lista[i]
+        while inf <= sup:
+            if inf not in vistos:
+                vistos.append(inf)
+            inf +=1
+        i+=1
+    return len(vistos)
+# Pruebas
+print(enteros_cubiertos([(80, 81), (1, 2), (9, 11)]))  
+print(enteros_cubiertos([(3, 6), (4, 6), (5, 6)]))     
+print(enteros_cubiertos([(1, 2), (1, 2), (1, 2)]))     
+print(enteros_cubiertos([(1, 6)]))                     
