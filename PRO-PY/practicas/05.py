@@ -10,6 +10,8 @@ Restriccciones :
  [1,2,3,1,2,0,5]->[[1,2,3][1,2][0,5]]"""
 
 def particiones_crecientes(xs: list[int]) -> list[list[int]]:
+    if xs == []:
+        return []
     resultado = []
     actual = [xs[0]]               
     i = 1
@@ -23,6 +25,7 @@ def particiones_crecientes(xs: list[int]) -> list[list[int]]:
 
     resultado.append(actual)       
     return resultado
-
+ 
 print(particiones_crecientes([1,2,3,1,2,0,5]))
 print(particiones_crecientes([4,5,3,1,2,1,5,7,8,1,3,2,5,3,4]))
+print(particiones_crecientes([]))
