@@ -12,18 +12,16 @@ Restriccciones :
 def particiones_crecientes(xs: list[int]) -> list[list[int]]:
     if xs == []:
         return []
-    resultado = []
-    actual = [xs[0]]               
+    actual = [xs[0]]  
+    resultado = [actual]             
     i = 1
     while i < len(xs):
         if xs[i] > xs[i - 1]:      
             actual.append(xs[i])
-        else:                      
-            resultado.append(actual)
-            actual = [xs[i]]
-        i += 1
-
-    resultado.append(actual)       
+        else: 
+            actual = [xs[i]]                     
+            resultado.append(actual)    
+        i += 1       
     return resultado
  
 print(particiones_crecientes([1,2,3,1,2,0,5]))
