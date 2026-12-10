@@ -32,3 +32,19 @@ def son_anagramas (palabra1, palabra2):
     palabra1= list(''.join(palabra1.lower().split()))
     palabra2= list(''.join(palabra2.lower().split()))
     return palabra1 == palabra2
+"""
+Ecribir una función llamada mezclar _ordenadas con la siguiente signatura:
+mezclar_ordenadas(lst1:list[int],lst2: list[int])->list[int]
+que sea pura y recursiva, que reciba dos listar ordenanadas de numero entero de forma ascendente y que devuelva una única lista ordenada que contenga todos los elementos de abas listas (incluyendo duplicados si los hubiera).
+"""
+def mezclar_ordenadas(lst1: list[int], lst2: list[int]) -> list[int]:
+    # Caso base: si una lista está vacía, la mezcla es la otra
+    if lst1 == []:
+        return lst2 [:]
+    if lst2 == []:
+        return lst1 [:]
+    # Caso recursivo: comparamos las cabeceras
+    if lst1[0] <= lst2[0]:
+        return [lst1[0]] + mezclar_ordenadas(lst1[1:], lst2)
+    else:
+        return [lst2[0]] + mezclar_ordenadas(lst1, lst2[1:])
